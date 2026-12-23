@@ -1,0 +1,34 @@
+state: /tmp/org-run/state/memo.md + /tmp/org-run/state/receipt.json
+# Fallback Watch — SAMPLE — Acme Agent Infra (fictional)
+Policy `acme-routing-v3` · run 2026-12-14 · horizon 45d (to 2027-01-28) · **Verdict: ALERT**
+
+## ⚠ ALERT — only permitted route lost
+
+- **Checkout agent**: Checkout agent loses its only permitted route(s) (1 -> 0) by 2027-01-28. No policy-permitted fallback remains.
+  - provider-a/model-x1 model_retirement 2027-01-15 — model-x1 retired; migrate to model-x2 (not yet in buyer policy). ([source](https://example.invalid/provider-a/deprecations/model-x1))
+
+**Action:** approve a replacement route into policy before the effective date, or accept a hard outage on this workload. This is the failure Fallback Watch exists to surface early.
+
+## Other changes
+
+- [warning] Doc summarizer: provider-c/model-z3 model_retirement effective 2027-06-01 (beyond 45d horizon). [source](https://example.invalid/provider-c/deprecations/model-z3)
+- [warning] Support copilot drops to a single permitted route (2 -> 1); next removal strands it. [source](https://example.invalid/provider-a/deprecations/model-x1)
+- [info] Doc summarizer: provider-b/model-y2 price change effective 2027-01-01. [source](https://example.invalid/provider-b/pricing)
+- [info] Support copilot: provider-b/model-y2 price change effective 2027-01-01. [source](https://example.invalid/provider-b/pricing)
+
+## Route depth by workload
+
+| Workload | Criticality | Routes before | Routes after |
+|---|---|---|---|
+| Checkout agent | critical | 1 | 0 ⚠ |
+| Support copilot | standard | 2 | 1 |
+| Doc summarizer | standard | 3 | 3 |
+
+## Since last run: ALERT -> ALERT
+
+- New alerts: 0 · Resolved: 0 · Persisting: 5
+
+---
+Scope: policy-permitted routes vs announced provider/model changes. Proves route permission, not runtime availability.
+Receipt sha256: `cb1ff61614e33c6c3588d134873046559c54ac785f3b899c50e6ad6324abb7de`
+

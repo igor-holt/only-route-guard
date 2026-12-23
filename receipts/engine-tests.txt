@@ -1,0 +1,19 @@
+test_all_routes_removed_also_alerts (test_fallback_watch.TestAlert.test_all_routes_removed_also_alerts) ... ok
+test_beyond_horizon_is_warning_not_alert (test_fallback_watch.TestAlert.test_beyond_horizon_is_warning_not_alert) ... ok
+test_clear_when_feed_empty (test_fallback_watch.TestAlert.test_clear_when_feed_empty) ... ok
+test_deterministic_receipt (test_fallback_watch.TestAlert.test_deterministic_receipt) ... ok
+test_memo_contains_alert_source_receipt (test_fallback_watch.TestAlert.test_memo_contains_alert_source_receipt) ... ok
+test_month_over_month_diff (test_fallback_watch.TestAlert.test_month_over_month_diff) ... ok
+test_no_false_fire_unrelated_model (test_fallback_watch.TestAlert.test_no_false_fire_unrelated_model) ... ok
+test_no_false_fire_when_fallback_remains (test_fallback_watch.TestAlert.test_no_false_fire_when_fallback_remains) ... ok
+test_only_route_lost_fires (test_fallback_watch.TestAlert.test_only_route_lost_fires) ... ok
+test_nurture_when_gates_missing (test_fallback_watch.TestIntake.test_nurture_when_gates_missing) ... ok
+test_past_decision_date_fails_gate (test_fallback_watch.TestIntake.test_past_decision_date_fails_gate) ... ok
+test_qualified (test_fallback_watch.TestIntake.test_qualified) ... ok
+test_event_without_source_rejected (test_fallback_watch.TestValidation.test_event_without_source_rejected) ... ok
+test_zero_route_workload_rejected (test_fallback_watch.TestValidation.test_zero_route_workload_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.005s
+
+OK
