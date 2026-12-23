@@ -7,6 +7,15 @@ the effective date — alerting only, never auto-migrating.
 
 Built for the OpenClaw DEV Challenge Round 2 (Workshop Wonders track).
 
+## Demo
+
+[Terminal demo video (56s)](demo/only-route-guard-terminal-demo.mp4) —
+run 1 raises the `ONLY_ROUTE_LOST` alert (exit 2), run 2 reports the same
+alert as persisting (New 0, Persisting 5) instead of re-paging. The demo
+uses the fictional SAMPLE fixtures in `fixtures/` and shows the guard
+script in a terminal; it is not a live OpenClaw invocation (see Honest
+limits).
+
 ## How it works
 
 On a schedule (e.g. daily via OpenClaw cron) or on `/only-route-guard`
