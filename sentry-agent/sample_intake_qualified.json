@@ -1,0 +1,1 @@
+{"company":"SAMPLE — Acme Agent Infra (fictional)","concrete_change":"Provider A retires model-x1 in January; checkout agent has no permitted fallback and we must approve a replacement route.","decision_date":"2027-01-10","providers":["provider-a","provider-b"],"release_owner":{"email":"owner@example.invalid","name":"Sample Owner"}}
